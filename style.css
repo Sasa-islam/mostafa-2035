@@ -1,0 +1,59 @@
+.image-container {
+    position: relative;
+    width: 450px;   /* نفس مقاس الصورة تقريباً */
+}
+
+.image-container img {
+    width: 100%;
+    display: block;
+}
+
+.circle {
+    position: absolute;
+    width: 34px;
+    height: 34px;
+    border: 2px solid black;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 34px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    background: white;
+}
+
+/* ----- 11 دايرة مظبوطين ----- */
+
+/* الصلوات */
+.circle:nth-of-type(1){ top: 21%; left: 11%; }
+.circle:nth-of-type(2){ top: 27.5%; left: 11%; }
+.circle:nth-of-type(3){ top: 34%; left: 11%; }
+.circle:nth-of-type(4){ top: 40%; left: 11%; }
+.circle:nth-of-type(5){ top: 47%; left: 11%; }
+.circle:nth-of-type(6){ top: 53%; left: 11%; }
+
+/* الأعمال الصالحة */
+.circle:nth-of-type(7){ top: 65.5%; left: 11%; }
+.circle:nth-of-type(8){ top: 72%; left: 11%; }
+.circle:nth-of-type(9){ top: 78%; left: 11%; }
+.circle:nth-of-type(10){ top: 84%; left: 11%; }
+.circle:nth-of-type(11){ top: 90%; left: 11%; }
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;   /* توسيط أفقي */
+    align-items: center;       /* توسيط عمودي */
+    background-color: #f4f4f4; /* اختياري */
+}
+
+.image-container {
+    position: relative;
+    width: 450px;
+}
+
+.image-container img {
+    width: 100%;
+    display: block;
+}
